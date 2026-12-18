@@ -1,0 +1,44 @@
+# Large extracted assets (use Git LFS or external storage)
+Extracted/Textures_PNG_Complete/*.png
+Extracted/Textures_PNG_Complete/*/
+Extracted/Textures_PNG_Final/
+Extracted/Textures_PNG_Test/
+Extracted/Textures_With_Mips/
+Extracted/GLTF_Complete/*.bin
+Extracted/GLTF_Complete/*.gltf
+Extracted/GLTF_Complete/Animations/
+Extracted/GLTF_Complete/Decoded_Animations/
+Extracted/GLTF_LOD/
+Extracted/Morph_LOD/
+Extracted/Characters/
+Extracted/Environments/
+Extracted/Vehicles/
+Extracted/Geometry_Full/
+Extracted/Models/
+Extracted/Audio/
+Extracted/Audio_WAV/
+Extracted/Speech/
+Extracted/Other/
+Extracted/MipHints_decompressed.dat
+
+# Analysis outputs (large binary)
+Analysis/Decompressed_Shaders/
+Analysis/MipGen_decompressed.dat
+
+# APK contents
+APK_Contents/
+
+# Raw assets (original game files)
+RawAssets/
+
+# Build artifacts
+*.pyc
+__pycache__/
+*.log
+
+# Keep these for repo:
+# - Analysis/Scripts/ (all Python scripts)
+# - Analysis/FINAL_REVERSE_ENGINEERING_REPORT.md
+# - Extracted/Shaders/ (small SPIR-V files)
+# - Extracted/GLTF_Complete/*.json (analysis JSONs)
+# - Extracted/Animations/*.json (analysis JSONs)

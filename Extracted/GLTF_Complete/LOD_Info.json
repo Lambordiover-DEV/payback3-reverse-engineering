@@ -1,0 +1,554 @@
+{
+  "num_entries": 61,
+  "entries": [
+    {
+      "index": 0,
+      "vert_off": 136973,
+      "idx_off": 30154,
+      "unk2": 2193484,
+      "unk3": 41161,
+      "lod_level": 0,
+      "data_off": 0
+    },
+    {
+      "index": 1,
+      "vert_off": 0,
+      "idx_off": 0,
+      "unk2": 0,
+      "unk3": 0,
+      "lod_level": 27,
+      "data_off": 168951
+    },
+    {
+      "index": 2,
+      "vert_off": 53029,
+      "idx_off": 33793,
+      "unk2": 30074,
+      "unk3": 88492,
+      "lod_level": 52,
+      "data_off": 276043
+    },
+    {
+      "index": 3,
+      "vert_off": 96399,
+      "idx_off": 84629,
+      "unk2": 34754,
+      "unk3": 142169,
+      "lod_level": 82,
+      "data_off": 373522
+    },
+    {
+      "index": 4,
+      "vert_off": 133330,
+      "idx_off": 102620,
+      "unk2": 39026,
+      "unk3": 188104,
+      "lod_level": 112,
+      "data_off": 463103
+    },
+    {
+      "index": 5,
+      "vert_off": 168176,
+      "idx_off": 119128,
+      "unk2": 42529,
+      "unk3": 230455,
+      "lod_level": 140,
+      "data_off": 542955
+    },
+    {
+      "index": 6,
+      "vert_off": 201944,
+      "idx_off": 153379,
+      "unk2": 44918,
+      "unk3": 270296,
+      "lod_level": 169,
+      "data_off": 642057
+    },
+    {
+      "index": 7,
+      "vert_off": 242015,
+      "idx_off": 180749,
+      "unk2": 47259,
+      "unk3": 317665,
+      "lod_level": 199,
+      "data_off": 724170
+    },
+    {
+      "index": 8,
+      "vert_off": 278876,
+      "idx_off": 201230,
+      "unk2": 48645,
+      "unk3": 359884,
+      "lod_level": 230,
+      "data_off": 815511
+    },
+    {
+      "index": 9,
+      "vert_off": 317545,
+      "idx_off": 222047,
+      "unk2": 51022,
+      "unk3": 403413,
+      "lod_level": 260,
+      "data_off": 882202
+    },
+    {
+      "index": 10,
+      "vert_off": 343886,
+      "idx_off": 235182,
+      "unk2": 52699,
+      "unk3": 434272,
+      "lod_level": 290,
+      "data_off": 974063
+    },
+    {
+      "index": 11,
+      "vert_off": 381625,
+      "idx_off": 258148,
+      "unk2": 54536,
+      "unk3": 479595,
+      "lod_level": 320,
+      "data_off": 1057422
+    },
+    {
+      "index": 12,
+      "vert_off": 417290,
+      "idx_off": 277451,
+      "unk2": 55487,
+      "unk3": 520619,
+      "lod_level": 350,
+      "data_off": 1146236
+    },
+    {
+      "index": 13,
+      "vert_off": 454433,
+      "idx_off": 297510,
+      "unk2": 56959,
+      "unk3": 563855,
+      "lod_level": 374,
+      "data_off": 1161117
+    },
+    {
+      "index": 14,
+      "vert_off": 459735,
+      "idx_off": 300905,
+      "unk2": 57627,
+      "unk3": 570677,
+      "lod_level": 398,
+      "data_off": 1202235
+    },
+    {
+      "index": 15,
+      "vert_off": 475210,
+      "idx_off": 306606,
+      "unk2": 58232,
+      "unk3": 588580,
+      "lod_level": 424,
+      "data_off": 1216490
+    },
+    {
+      "index": 16,
+      "vert_off": 480730,
+      "idx_off": 309069,
+      "unk2": 58572,
+      "unk3": 595318,
+      "lod_level": 443,
+      "data_off": 1240523
+    },
+    {
+      "index": 17,
+      "vert_off": 490278,
+      "idx_off": 314885,
+      "unk2": 58934,
+      "unk3": 606349,
+      "lod_level": 473,
+      "data_off": 1318460
+    },
+    {
+      "index": 18,
+      "vert_off": 521316,
+      "idx_off": 330530,
+      "unk2": 60532,
+      "unk3": 643338,
+      "lod_level": 506,
+      "data_off": 1381199
+    },
+    {
+      "index": 19,
+      "vert_off": 546959,
+      "idx_off": 346820,
+      "unk2": 61687,
+      "unk3": 672563,
+      "lod_level": 522,
+      "data_off": 1417075
+    },
+    {
+      "index": 20,
+      "vert_off": 562790,
+      "idx_off": 352346,
+      "unk2": 62043,
+      "unk3": 689389,
+      "lod_level": 541,
+      "data_off": 1490553
+    },
+    {
+      "index": 21,
+      "vert_off": 595120,
+      "idx_off": 380801,
+      "unk2": 63806,
+      "unk3": 726536,
+      "lod_level": 570,
+      "data_off": 1564712
+    },
+    {
+      "index": 22,
+      "vert_off": 625842,
+      "idx_off": 398867,
+      "unk2": 64982,
+      "unk3": 762440,
+      "lod_level": 598,
+      "data_off": 1628498
+    },
+    {
+      "index": 23,
+      "vert_off": 652670,
+      "idx_off": 413877,
+      "unk2": 66024,
+      "unk3": 793906,
+      "lod_level": 630,
+      "data_off": 1738864
+    },
+    {
+      "index": 24,
+      "vert_off": 695382,
+      "idx_off": 443052,
+      "unk2": 69597,
+      "unk3": 846487,
+      "lod_level": 660,
+      "data_off": 1836617
+    },
+    {
+      "index": 25,
+      "vert_off": 736733,
+      "idx_off": 469830,
+      "unk2": 71302,
+      "unk3": 894722,
+      "lod_level": 690,
+      "data_off": 1929118
+    },
+    {
+      "index": 26,
+      "vert_off": 775631,
+      "idx_off": 493382,
+      "unk2": 72858,
+      "unk3": 940205,
+      "lod_level": 720,
+      "data_off": 2032702
+    },
+    {
+      "index": 27,
+      "vert_off": 818502,
+      "idx_off": 521856,
+      "unk2": 75444,
+      "unk3": 991927,
+      "lod_level": 750,
+      "data_off": 2135230
+    },
+    {
+      "index": 28,
+      "vert_off": 861175,
+      "idx_off": 547942,
+      "unk2": 77092,
+      "unk3": 1042017,
+      "lod_level": 780,
+      "data_off": 2232134
+    },
+    {
+      "index": 29,
+      "vert_off": 902485,
+      "idx_off": 572371,
+      "unk2": 78397,
+      "unk3": 1089883,
+      "lod_level": 810,
+      "data_off": 2329307
+    },
+    {
+      "index": 30,
+      "vert_off": 941853,
+      "idx_off": 601773,
+      "unk2": 80834,
+      "unk3": 1136728,
+      "lod_level": 840,
+      "data_off": 2414051
+    },
+    {
+      "index": 31,
+      "vert_off": 978415,
+      "idx_off": 620260,
+      "unk2": 81777,
+      "unk3": 1178786,
+      "lod_level": 870,
+      "data_off": 2492653
+    },
+    {
+      "index": 32,
+      "vert_off": 1011952,
+      "idx_off": 633891,
+      "unk2": 83080,
+      "unk3": 1218275,
+      "lod_level": 900,
+      "data_off": 2575502
+    },
+    {
+      "index": 33,
+      "vert_off": 1042841,
+      "idx_off": 646530,
+      "unk2": 86508,
+      "unk3": 1256640,
+      "lod_level": 934,
+      "data_off": 2805077
+    },
+    {
+      "index": 34,
+      "vert_off": 1127184,
+      "idx_off": 700979,
+      "unk2": 96418,
+      "unk3": 1363348,
+      "lod_level": 964,
+      "data_off": 2877581
+    },
+    {
+      "index": 35,
+      "vert_off": 1158303,
+      "idx_off": 707897,
+      "unk2": 97188,
+      "unk3": 1399359,
+      "lod_level": 994,
+      "data_off": 2946451
+    },
+    {
+      "index": 36,
+      "vert_off": 1188163,
+      "idx_off": 714220,
+      "unk2": 97748,
+      "unk3": 1433589,
+      "lod_level": 1025,
+      "data_off": 3034307
+    },
+    {
+      "index": 37,
+      "vert_off": 1226659,
+      "idx_off": 727932,
+      "unk2": 98696,
+      "unk3": 1477391,
+      "lod_level": 1055,
+      "data_off": 3113110
+    },
+    {
+      "index": 38,
+      "vert_off": 1260292,
+      "idx_off": 737943,
+      "unk2": 99650,
+      "unk3": 1515830,
+      "lod_level": 1083,
+      "data_off": 3235082
+    },
+    {
+      "index": 39,
+      "vert_off": 1311090,
+      "idx_off": 754746,
+      "unk2": 101189,
+      "unk3": 1571583,
+      "lod_level": 1113,
+      "data_off": 3344637
+    },
+    {
+      "index": 40,
+      "vert_off": 1356648,
+      "idx_off": 782950,
+      "unk2": 102883,
+      "unk3": 1623722,
+      "lod_level": 1143,
+      "data_off": 3456555
+    },
+    {
+      "index": 41,
+      "vert_off": 1401176,
+      "idx_off": 810576,
+      "unk2": 105289,
+      "unk3": 1677181,
+      "lod_level": 1168,
+      "data_off": 3689322
+    },
+    {
+      "index": 42,
+      "vert_off": 1492277,
+      "idx_off": 927648,
+      "unk2": 114899,
+      "unk3": 1793747,
+      "lod_level": 1199,
+      "data_off": 3773977
+    },
+    {
+      "index": 43,
+      "vert_off": 1528458,
+      "idx_off": 939875,
+      "unk2": 115896,
+      "unk3": 1835107,
+      "lod_level": 1229,
+      "data_off": 3853244
+    },
+    {
+      "index": 44,
+      "vert_off": 1563515,
+      "idx_off": 953013,
+      "unk2": 116839,
+      "unk3": 1875321,
+      "lod_level": 1260,
+      "data_off": 3936107
+    },
+    {
+      "index": 45,
+      "vert_off": 1600143,
+      "idx_off": 966202,
+      "unk2": 117764,
+      "unk3": 1917077,
+      "lod_level": 1291,
+      "data_off": 4017040
+    },
+    {
+      "index": 46,
+      "vert_off": 1634497,
+      "idx_off": 975107,
+      "unk2": 118837,
+      "unk3": 1957145,
+      "lod_level": 1317,
+      "data_off": 4099612
+    },
+    {
+      "index": 47,
+      "vert_off": 1666562,
+      "idx_off": 986975,
+      "unk2": 121842,
+      "unk3": 1994966,
+      "lod_level": 1348,
+      "data_off": 4187743
+    },
+    {
+      "index": 48,
+      "vert_off": 1700722,
+      "idx_off": 1003634,
+      "unk2": 126279,
+      "unk3": 2038101,
+      "lod_level": 1378,
+      "data_off": 4274235
+    },
+    {
+      "index": 49,
+      "vert_off": 1733224,
+      "idx_off": 1019454,
+      "unk2": 130818,
+      "unk3": 2079860,
+      "lod_level": 1403,
+      "data_off": 4347471
+    },
+    {
+      "index": 50,
+      "vert_off": 1764326,
+      "idx_off": 1039642,
+      "unk2": 132744,
+      "unk3": 2115853,
+      "lod_level": 1433,
+      "data_off": 4428946
+    },
+    {
+      "index": 51,
+      "vert_off": 1800355,
+      "idx_off": 1060114,
+      "unk2": 134372,
+      "unk3": 2155254,
+      "lod_level": 1463,
+      "data_off": 4509415
+    },
+    {
+      "index": 52,
+      "vert_off": 1835417,
+      "idx_off": 1080023,
+      "unk2": 135818,
+      "unk3": 2193484,
+      "lod_level": 1476,
+      "data_off": 4511396
+    },
+    {
+      "index": 53,
+      "vert_off": 1836308,
+      "idx_off": 1080409,
+      "unk2": 135843,
+      "unk3": 2193484,
+      "lod_level": 1492,
+      "data_off": 4512392
+    },
+    {
+      "index": 54,
+      "vert_off": 1836722,
+      "idx_off": 1080471,
+      "unk2": 135849,
+      "unk3": 2193484,
+      "lod_level": 1505,
+      "data_off": 4530843
+    },
+    {
+      "index": 55,
+      "vert_off": 1845248,
+      "idx_off": 1086763,
+      "unk2": 136216,
+      "unk3": 2193484,
+      "lod_level": 1521,
+      "data_off": 4548643
+    },
+    {
+      "index": 56,
+      "vert_off": 1853266,
+      "idx_off": 1092574,
+      "unk2": 136631,
+      "unk3": 2193484,
+      "lod_level": 1534,
+      "data_off": 4555286
+    },
+    {
+      "index": 57,
+      "vert_off": 1856041,
+      "idx_off": 1094431,
+      "unk2": 136718,
+      "unk3": 2193484,
+      "lod_level": 1550,
+      "data_off": 4560981
+    },
+    {
+      "index": 58,
+      "vert_off": 1858373,
+      "idx_off": 1095897,
+      "unk2": 136799,
+      "unk3": 2193484,
+      "lod_level": 1561,
+      "data_off": 4564249
+    },
+    {
+      "index": 59,
+      "vert_off": 1859746,
+      "idx_off": 1096389,
+      "unk2": 136826,
+      "unk3": 2193484,
+      "lod_level": 1575,
+      "data_off": 4567764
+    },
+    {
+      "index": 60,
+      "vert_off": 1861292,
+      "idx_off": 1097359,
+      "unk2": 136864,
+      "unk3": 2193484,
+      "lod_level": 1588,
+      "data_off": 4572774
+    }
+  ]
+}

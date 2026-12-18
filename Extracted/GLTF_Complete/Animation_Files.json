@@ -1,0 +1,71 @@
+{
+  "ObjCharacterAnimFemale.dat": {
+    "name": "ObjCharacterAnimFemale.dat",
+    "file_size": 102026,
+    "count": 57,
+    "int16_count": 51011,
+    "has_magic_pattern": true,
+    "first_12_int16": [
+      14337,
+      2435,
+      0,
+      0,
+      0,
+      24576,
+      31978,
+      -18595,
+      6266,
+      2652,
+      -26466,
+      31902
+    ],
+    "per_frame_int16": 894,
+    "remainder": 53
+  },
+  "ObjCharacterAnimMale.dat": {
+    "name": "ObjCharacterAnimMale.dat",
+    "file_size": 99186,
+    "count": 57,
+    "int16_count": 49591,
+    "has_magic_pattern": true,
+    "first_12_int16": [
+      -18431,
+      2484,
+      0,
+      0,
+      0,
+      24576,
+      32234,
+      22066,
+      -6368,
+      2487,
+      30324,
+      11301
+    ],
+    "per_frame_int16": 870,
+    "remainder": 1
+  },
+  "VehicleAnimData.dat": {
+    "name": "VehicleAnimData.dat",
+    "file_size": 9709,
+    "count": 56,
+    "int16_count": 4852,
+    "has_magic_pattern": true,
+    "first_12_int16": [
+      -21503,
+      432,
+      0,
+      0,
+      0,
+      24576,
+      -32766,
+      20687,
+      -31313,
+      -16487,
+      -7575,
+      13622
+    ],
+    "per_frame_int16": 86,
+    "remainder": 36
+  }
+}
