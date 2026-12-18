@@ -61,7 +61,7 @@
 
 | Task | Blocker | Potential Approach |
 |------|---------|-------------------|
-| **Scene Graph Reconstruction** | All structure file fields are 100% unique pointers (no shared indices) | Hook game runtime to trace pointer resolution; analyze ObjMeshEnvParts.dat + ObjStructureSkinned.dat together in memory |
+| **Scene Graph Reconstruction** | All structure file fields are 100% unique pointers (no shared indices) | **IN PROGRESS**: Structure files extracted; Frida hook created (`scene_graph_hook.js`); static analysis script created (`48_build_scene_graph.py`). Need runtime execution on device/emulator. |
 | **TexGroup Mipmap Tables** | 229-entry uint16 tables appear encrypted per file | Dump decrypted tables from GPU driver/command buffer; search for decryption routine in libpayback3.so |
 | **SoundData.dat MP3 Extraction** | Header encrypted, MP3 frames interleaved with garbage | Hook audio decoder; dump decrypted header from memory |
 | **Full SPIR-V Shader Set** | Shaders_SPIRV folder contains mipmap data; no other SPIR-V found | Search for shader bytecode in other APK splits; hook Vulkan shader module creation |
@@ -70,12 +70,20 @@
 
 ## 📋 NEXT STEPS (If Continuing)
 
-### Priority 1: Scene Graph (High Impact)
+### Priority 1: Scene Graph (High Impact) - **TOOLS READY**
 ```bash
-# Analyze structure file cross-references in memory
-# 1. Dump ObjMeshEnvParts.dat + ObjStructureSkinned.dat at runtime
-# 2. Trace pointer dereferences to find transform/material tables
-# 3. Build hierarchy from live memory
+# 1. Static analysis (already done)
+python Analysis/Scripts/48_build_scene_graph.py
+
+# 2. Runtime hooking (requires Android device/emulator with Frida)
+#    Push scene_graph_hook.js to device and run:
+frida -U -f net.apex.designs.pb3 -l scene_graph_hook.js --no-pause
+
+# 3. In-game: Load a level to trigger OBJ_LoadStructures
+#    Hook will log all structure loading and dump parsed data
+
+# 4. Correlate runtime pointers with static structure data
+#    Use Scene_Graph_Structure_Data.json for reference
 ```
 
 ### Priority 2: TexGroup Mipmaps (Visual Quality)
@@ -127,6 +135,12 @@ python Analysis/Scripts/44_lza_decompressor.py --test-tables --lib libpayback3.s
 
 # Parse PBL4
 python Analysis/Scripts/45_parse_pbl4.py RawAssets/Shaders_SPIRV/Loading.pack
+
+# Scene Graph analysis (NEW)
+python Analysis/Scripts/48_build_scene_graph.py
+
+# Runtime hook (requires Frida on Android)
+frida -U -f net.apex.designs.pb3 -l Analysis/Scripts/scene_graph_hook.js --no-pause
 ```
 
 ---
@@ -150,9 +164,10 @@ python Analysis/Scripts/45_parse_pbl4.py RawAssets/Shaders_SPIRV/Loading.pack
 - **APK Splits:** 6 (base, arm64_v8a, fr, xxhdpi, gpdeku, gpdeku.config.arm64_v8a)
 - **Native Library:** libpayback3.so (ARM64, ~8 MB)
 - **Formats Reverse Engineered:** 8 (AMCT/TCMA, GCV1/GCS1, GCR1/GCM1, GCL1, PBL4, LZA, Animation, PBSP)
-- **Scripts Written:** 47 Python scripts
-- **Lines of Analysis Code:** ~15,000+
+- **Scripts Written:** 49 Python scripts (+ 1 Frida hook)
+- **Lines of Analysis Code:** ~16,000+
 - **Assets Extracted:** 107 textures, 3 meshes, 7 morphs × 3, 61 LODs, 6 animations, 1 SPIR-V
+- **Structure Files Parsed:** ObjMeshEnvParts.dat (969×30), ObjStructureSkinned.dat (884×8)
 - **Commit:** `298a876` (55,316 lines, 69 files)
 
 ---
